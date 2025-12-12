@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+html,
+body {
+  @apply bg-white dark:bg-gray-950;
+
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+  }
+}
+
+/* Styles for MicroAnswer widget content */
+.autodoc-widget {
+  @apply text-gray-900 dark:text-gray-100;
+}
+
+.autodoc-widget h1 {
+  @apply text-4xl font-bold mt-8 mb-4;
+}
+
+.autodoc-widget h2 {
+  @apply text-3xl font-bold mt-6 mb-3;
+}
+
+.autodoc-widget h3 {
+  @apply text-2xl font-semibold mt-4 mb-2;
+}
+
+.autodoc-widget p {
+  @apply mb-4 leading-relaxed;
+}
+
+.autodoc-widget ul,
+.autodoc-widget ol {
+  @apply mb-4 ml-6;
+}
+
+.autodoc-widget ul {
+  @apply list-disc;
+}
+
+.autodoc-widget ol {
+  @apply list-decimal;
+}
+
+.autodoc-widget li {
+  @apply mb-2;
+}
+
+.autodoc-widget pre {
+  @apply bg-gray-100 dark:bg-gray-800 p-4 rounded-lg overflow-x-auto mb-4;
+}
+
+.autodoc-widget code {
+  @apply bg-gray-100 dark:bg-gray-800 px-1.5 py-0.5 rounded text-sm font-mono;
+}
+
+.autodoc-widget pre code {
+  @apply bg-transparent p-0;
+}
+
+.autodoc-widget a {
+  @apply text-blue-600 dark:text-blue-400 hover:underline;
+}
+
+.autodoc-widget strong {
+  @apply font-semibold;
+}
