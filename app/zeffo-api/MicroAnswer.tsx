@@ -1,8 +1,8 @@
 import React, { useEffect, useState, useRef } from "react";
 import ReactMarkdown from "react-markdown";
 
-const BASE_URL = "http://localhost:8000";
-const ENDPOINT = "http://localhost:8000/api/external/collect";
+const BASE_URL = "http://3.92.74.49";
+const ENDPOINT = "http://3.92.74.49/api/external/collect";
 
 export function MicroAnswer({ intentId }: { intentId: string }) {
   const [state, setState] = useState<{
